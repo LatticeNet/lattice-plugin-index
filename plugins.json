@@ -1,6 +1,6 @@
 {
   "schema": "lattice.plugin.index.v1",
-  "generated_at": "2026-10-25T13:31:06Z",
+  "generated_at": "2026-12-02T12:31:53Z",
   "status": "draft",
   "publishers": [
     {
@@ -16,9 +16,9 @@
       "publisher": "latticenet",
       "type": "system",
       "summary": "sing-box proxy manager with plugin-owned sandbox pages for Lines, VPN identities, per-node runtime profiles, and usage.",
-      "latest": "0.8.0",
+      "latest": "0.11.0",
       "channels": {
-        "stable": "0.8.0",
+        "stable": "0.11.0",
         "alpha": "0.11.0-alpha.8"
       },
       "capabilities": [
@@ -28,6 +28,20 @@
         "task:run"
       ],
       "releases": [
+        {
+          "version": "0.11.0",
+          "channel": "stable",
+          "capabilities": [
+            "node:read",
+            "network:plan",
+            "network:apply",
+            "task:run"
+          ],
+          "manifest_url": "https://github.com/LatticeNet/lattice-plugin-vpn-core/releases/download/v0.11.0/manifest.json",
+          "artifact_url": "https://github.com/LatticeNet/lattice-plugin-vpn-core/releases/download/v0.11.0/lattice-plugin-vpn-core-0.11.0.tar.gz",
+          "artifact_sha256": "9a19dbb5cf025f460f9a5d69cecff5bdd56e97f0d322944ad46d3ca85ca4f396",
+          "signature_ed25519": "kUZyE88sFEf7luj98HjJa5jzWo5mc+IoYek717GCnrtPHNY60HJQPP9BuZYpCMKuXa/VSY9IkfRa0QL4Il0JDA=="
+        },
         {
           "version": "0.11.0-alpha.8",
           "channel": "alpha",
@@ -414,9 +428,9 @@
       "publisher": "latticenet",
       "type": "system",
       "summary": "Sub-Store companion: imports vpn-core nodes into a managed Sub-Store subscription. The alpha channel is a self-contained signed bundle with its own sandboxed Extensions UI.",
-      "latest": "0.13.0",
+      "latest": "0.18.0",
       "channels": {
-        "stable": "0.13.0",
+        "stable": "0.18.0",
         "alpha": "0.18.0-alpha.2"
       },
       "capabilities": [
@@ -425,11 +439,25 @@
         "http:operator-target",
         "kv:read",
         "kv:write",
-        "secret:read",
-        "secret:write",
         "subscription:serve"
       ],
       "releases": [
+        {
+          "version": "0.18.0",
+          "channel": "stable",
+          "capabilities": [
+            "rpc:call",
+            "http:egress",
+            "http:operator-target",
+            "kv:read",
+            "kv:write",
+            "subscription:serve"
+          ],
+          "manifest_url": "https://github.com/LatticeNet/lattice-plugin-sub-store/releases/download/v0.18.0/manifest.json",
+          "artifact_url": "https://github.com/LatticeNet/lattice-plugin-sub-store/releases/download/v0.18.0/lattice-plugin-sub-store-0.18.0.tar.gz",
+          "artifact_sha256": "714e73a7f315f88bc79c0ef5d9d6cf5ab9b70d8552c6a1cb3117ec1050f3a2c9",
+          "signature_ed25519": "5Gz/fm7SUxYYY9YuRDR7Z9YiYyiJqS9Cb5uFWEbu2gn9cA8KkQEQMYjCGXCCl+3qnvxZ//5G2Sb8WLWG/l/zBw=="
+        },
         {
           "version": "0.18.0-alpha.2",
           "channel": "alpha",
@@ -1008,7 +1036,7 @@
       "summary": "nftables security-group firewall manager with plugin-owned Extensions UI backed by the core NetGuard compiler, linting, approval, dead-man watchdog, and node-agent apply pipeline.",
       "channels": {
         "alpha": "0.2.0-alpha.9",
-        "stable": "0.1.0"
+        "stable": "0.2.0"
       },
       "capabilities": [
         "node:read",
@@ -1017,6 +1045,20 @@
         "task:run"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "channel": "stable",
+          "capabilities": [
+            "node:read",
+            "network:plan",
+            "network:apply",
+            "task:run"
+          ],
+          "manifest_url": "https://github.com/LatticeNet/lattice-plugin-netguard/releases/download/v0.2.0/manifest.json",
+          "artifact_url": "https://github.com/LatticeNet/lattice-plugin-netguard/releases/download/v0.2.0/lattice-plugin-netguard-0.2.0.tar.gz",
+          "artifact_sha256": "6f612b3f96180e20c4d4c551a6a7428d181c6ce5c4efd4278a713d23515e682f",
+          "signature_ed25519": "EDqPyy3zQLn7qDCSRipyrfCc3mrUs6nMScFg956Uv7bNeK05d6EIjgiF6NLM+n+lwcZGylGg8XZd7CU8yI7nBw=="
+        },
         {
           "version": "0.2.0-alpha.9",
           "channel": "alpha",
@@ -1312,7 +1354,7 @@
           ]
         }
       ],
-      "latest": "0.1.0"
+      "latest": "0.2.0"
     },
     {
       "id": "latticenet.wireguard",
@@ -1322,7 +1364,7 @@
       "summary": "WireGuard networks manager with plugin-owned Extensions UI backed by the core topology compiler, safe key handling, approval, dead-man watchdog, and node-agent apply pipeline.",
       "channels": {
         "alpha": "0.2.0-alpha.8",
-        "stable": "0.1.0"
+        "stable": "0.2.0"
       },
       "capabilities": [
         "node:read",
@@ -1331,6 +1373,20 @@
         "task:run"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "channel": "stable",
+          "capabilities": [
+            "node:read",
+            "network:plan",
+            "network:apply",
+            "task:run"
+          ],
+          "manifest_url": "https://github.com/LatticeNet/lattice-plugin-wireguard/releases/download/v0.2.0/manifest.json",
+          "artifact_url": "https://github.com/LatticeNet/lattice-plugin-wireguard/releases/download/v0.2.0/lattice-plugin-wireguard-0.2.0.tar.gz",
+          "artifact_sha256": "818243f9d591d3d781af24030ebc16242f0a600256c01916a23f5e1e5dfa8636",
+          "signature_ed25519": "lxxFQruGrXlPCU3GkznoJ1EQptU4Vq93dHbDlqKAMgNQf14ApL7jyT5TNGK90ecKgrhYLqpEwiGwCq/8paxODg=="
+        },
         {
           "version": "0.2.0-alpha.8",
           "channel": "alpha",
@@ -1570,7 +1626,7 @@
           ]
         }
       ],
-      "latest": "0.1.0"
+      "latest": "0.2.0"
     }
   ],
   "signatures": []

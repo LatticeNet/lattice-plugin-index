@@ -1,6 +1,6 @@
 {
   "schema": "lattice.plugin.index.v1",
-  "generated_at": "2026-12-02T12:31:53Z",
+  "generated_at": "2026-12-05T01:47:23Z",
   "status": "draft",
   "publishers": [
     {
@@ -19,7 +19,7 @@
       "latest": "0.11.0",
       "channels": {
         "stable": "0.11.0",
-        "alpha": "0.11.0-alpha.8"
+        "alpha": "0.12.0-alpha.1"
       },
       "capabilities": [
         "node:read",
@@ -28,6 +28,20 @@
         "task:run"
       ],
       "releases": [
+        {
+          "version": "0.12.0-alpha.1",
+          "channel": "alpha",
+          "capabilities": [
+            "node:read",
+            "network:plan",
+            "network:apply",
+            "task:run"
+          ],
+          "manifest_url": "https://github.com/LatticeNet/lattice-plugin-vpn-core/releases/download/v0.12.0-alpha.1/manifest.json",
+          "artifact_url": "https://github.com/LatticeNet/lattice-plugin-vpn-core/releases/download/v0.12.0-alpha.1/lattice-plugin-vpn-core-0.12.0-alpha.1.tar.gz",
+          "artifact_sha256": "a4363290dd59ff88af61a2a073a28682dcf968508dc0c55d6a7d3d780e333203",
+          "signature_ed25519": "25o4PH3htArvX0+Ak5E7QARU93CfcwzVpKFqb9ZsdkWmDnJAE3CO9Upr7jspqYZNgV3h5akNZ0fjKuZbOT6bAw=="
+        },
         {
           "version": "0.11.0",
           "channel": "stable",
@@ -1035,7 +1049,7 @@
       "name": "netguard (nftables security groups)",
       "summary": "nftables security-group firewall manager with plugin-owned Extensions UI backed by the core NetGuard compiler, linting, approval, dead-man watchdog, and node-agent apply pipeline.",
       "channels": {
-        "alpha": "0.2.0-alpha.9",
+        "alpha": "0.3.0-alpha.1",
         "stable": "0.2.0"
       },
       "capabilities": [
@@ -1045,6 +1059,20 @@
         "task:run"
       ],
       "releases": [
+        {
+          "version": "0.3.0-alpha.1",
+          "channel": "alpha",
+          "capabilities": [
+            "node:read",
+            "network:plan",
+            "network:apply",
+            "task:run"
+          ],
+          "manifest_url": "https://github.com/LatticeNet/lattice-plugin-netguard/releases/download/v0.3.0-alpha.1/manifest.json",
+          "artifact_url": "https://github.com/LatticeNet/lattice-plugin-netguard/releases/download/v0.3.0-alpha.1/lattice-plugin-netguard-0.3.0-alpha.1.tar.gz",
+          "artifact_sha256": "05bf6d63d963b341c3c9fec1396025e3a72a1ae6d7f1b51a4efe7312c791d82b",
+          "signature_ed25519": "65o4SqWg0ZaCipGNmjrTLDNtQw4m8EJNsGLwi8PLedhDwfxUnGfpML2Eg3PRn0K14RMN+kmB7fqR35AkM/uxDA=="
+        },
         {
           "version": "0.2.0",
           "channel": "stable",
@@ -1363,7 +1391,7 @@
       "name": "wireguard (VPN networks)",
       "summary": "WireGuard networks manager with plugin-owned Extensions UI backed by the core topology compiler, safe key handling, approval, dead-man watchdog, and node-agent apply pipeline.",
       "channels": {
-        "alpha": "0.2.0-alpha.8",
+        "alpha": "0.3.0-alpha.1",
         "stable": "0.2.0"
       },
       "capabilities": [
@@ -1373,6 +1401,20 @@
         "task:run"
       ],
       "releases": [
+        {
+          "version": "0.3.0-alpha.1",
+          "channel": "alpha",
+          "capabilities": [
+            "node:read",
+            "network:plan",
+            "network:apply",
+            "task:run"
+          ],
+          "manifest_url": "https://github.com/LatticeNet/lattice-plugin-wireguard/releases/download/v0.3.0-alpha.1/manifest.json",
+          "artifact_url": "https://github.com/LatticeNet/lattice-plugin-wireguard/releases/download/v0.3.0-alpha.1/lattice-plugin-wireguard-0.3.0-alpha.1.tar.gz",
+          "artifact_sha256": "0a892ac4d174d99b62ed369494bf8b4bcc08886a4af1b770e3c9984f9337744b",
+          "signature_ed25519": "gIDgS8w8+3jVqt97xBojeLC2stO4eFAWesMyM/I8XLfUc+r90xuJiU71QWyXKasm2EvMRygGA0WnnWVt0Em0AA=="
+        },
         {
           "version": "0.2.0",
           "channel": "stable",
